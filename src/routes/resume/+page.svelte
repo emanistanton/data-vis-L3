@@ -1,3 +1,7 @@
+<script>
+  import { base } from "$app/paths";
+</script>
+
 <svelte:head>
   <title>Resume — Emani Stanton</title>
 </svelte:head>
@@ -5,10 +9,10 @@
 <div class="resume-page">
   <nav>
     <ul>
-      <li><a href=".">Home</a></li>
-      <li><a href="contact">Contact</a></li>
-      <li><a href="projects">Projects</a></li>
-      <li><a href="resume" class="current">Resume</a></li>
+      <li><a href={`${base}/`}>Home</a></li>
+      <li><a href={`${base}/contact`}>Contact</a></li>
+      <li><a href={`${base}/projects`}>Projects</a></li>
+      <li><a href={`${base}/resume`} class="current">Resume</a></li>
       <li><a href="https://github.com/emanistanton" target="_blank">GitHub</a></li>
     </ul>
   </nav>
@@ -18,7 +22,7 @@
       <h1>Emani Stanton</h1>
       <p>Phone: (678)-314-5737 · Email: <a href="mailto:emani04@mit.edu">emani04@mit.edu</a></p>
       <p>
-        <a class="resume-download" href="/Emani%20Stanton%20-%20Resume%202026.pdf" target="_blank"
+        <a class="resume-download" href={`${base}/Emani%20Stanton%20-%20Resume%202026.pdf`} target="_blank"
           >Download PDF</a
         >
       </p>

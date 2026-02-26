@@ -1,13 +1,17 @@
+<script>
+  import { base } from "$app/paths";
+</script>
+
 <svelte:head>
   <title>Contact me</title>
 </svelte:head>
 
 <nav>
   <ul>
-    <li><a href=".">Home</a></li>
-    <li><a href="contact" class="current">Contact</a></li>
-    <li><a href="projects">Projects</a></li>
-    <li><a href="resume">Resume</a></li>
+    <li><a href={`${base}/`}>Home</a></li>
+    <li><a href={`${base}/contact`} class="current">Contact</a></li>
+    <li><a href={`${base}/projects`}>Projects</a></li>
+    <li><a href={`${base}/resume`}>Resume</a></li>
     <li><a href="https://github.com/emanistanton" target="_blank">GitHub</a></li>
   </ul>
 </nav>
